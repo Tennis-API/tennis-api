@@ -8,13 +8,10 @@ The Tennis API provides structured tennis data across Grand Slam tournaments, Ma
 
 ## API Access
 
-RapidAPI listing:
-
-https://rapidapi.com/jjrm365-kIFr3Nx_odV/api/tennis-api-atp-wta-itf
-
-Official website:
-
-https://tennis-api.com
+- 🚀 **RapidAPI:** [Tennis API – ATP, WTA, ITF](https://rapidapi.com/jjrm365-kIFr3Nx_odV/api/tennis-api-atp-wta-itf) – free BASIC plan
+- 🌐 **Website:** [tennis-api.com](https://tennis-api.com)
+- 🏟️ **SportsAPI365 Tennis API:** [sportsapi365.com/sports/tennis](https://sportsapi365.com/sports/tennis)
+- 📘 **Documentation:** [Tennis API docs](https://sportsapi365.com/docs/rapid/tennis)
 
 GitLab project:
 
@@ -273,6 +270,14 @@ RapidAPI listing:
 
 https://rapidapi.com/jjrm365-kIFr3Nx_odV/api/tennis-api-atp-wta-itf
 
+SportsAPI365 Tennis API:
+
+https://sportsapi365.com/sports/tennis
+
+Documentation:
+
+https://sportsapi365.com/docs/rapid/tennis
+
 Example consumer production website:
 
 https://matchstat.com/predictions-tips/the-best-tennis-data-api-for-stats/
@@ -280,3 +285,13 @@ https://matchstat.com/predictions-tips/the-best-tennis-data-api-for-stats/
 GitLab project:
 
 https://gitlab.com/jimbojames365/tennis-api
+
+---
+
+## Related Sports APIs
+
+The same provider publishes APIs for 8 sports through [SportsAPI365](https://sportsapi365.com/):
+
+- ⚽ [Soccer API](https://github.com/soccer-api/soccer-api) – live scores, xG, shot maps and odds · [soccer-api.com](https://soccer-api.com/)
+- 🏏 [Cricket API](https://github.com/Cricket-apis/cricket-api) – live scores, ball-by-ball data and odds · [cricket-api.net](https://cricket-api.net/)
+- 🏀 Basketball · 🏒 Ice hockey · ⚾ Baseball · 🏈 NFL · 🏓 Table tennis – [sportsapi365.com](https://sportsapi365.com/)
